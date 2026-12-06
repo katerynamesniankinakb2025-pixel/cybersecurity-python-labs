@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+
+# Reports (kept locally)
+reports/
